@@ -1,0 +1,82 @@
+{
+ "hands": [
+  {
+   "key": "documentary",
+   "label": "工艺纪录片",
+   "type": "video",
+   "src": null,
+   "credit": null,
+   "permission": null
+  },
+  {
+   "key": "interview",
+   "label": "匠人访谈",
+   "type": "video",
+   "src": "media/hands-interview-ai-illustration.mp4",
+   "credit": "访谈原声 × AI 艺术示意影像（画面非工艺实录）",
+   "permission": "内部完整版与母馆内嵌展陈（用户提供成片）；public/ 外发预留版不含原声",
+   "aiIllustration": true
+  },
+  {
+   "key": "closeup",
+   "label": "手部特写",
+   "type": "video",
+   "src": null,
+   "credit": null,
+   "permission": null
+  },
+  {
+   "key": "voice",
+   "label": "口述史",
+   "type": "audio",
+   "src": null,
+   "credit": null,
+   "permission": null
+  },
+  {
+   "key": "sound",
+   "label": "现场声音",
+   "type": "audio",
+   "src": null,
+   "credit": null,
+   "permission": null
+  }
+ ],
+ "archive": [
+  {
+   "key": "history",
+   "label": "历史影像",
+   "type": "image",
+   "location": "wall",
+   "items": []
+  },
+  {
+   "key": "city",
+   "label": "城市影像",
+   "type": "video",
+   "location": "wall",
+   "items": []
+  },
+  {
+   "key": "map",
+   "label": "城市地图",
+   "type": "image",
+   "location": "map",
+   "items": []
+  },
+  {
+   "key": "lineage",
+   "label": "传承关系",
+   "type": "document",
+   "location": "case",
+   "items": []
+  },
+  {
+   "key": "community",
+   "label": "社区记忆",
+   "type": "audio",
+   "location": "listening",
+   "items": []
+  }
+ ]
+}

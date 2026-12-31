@@ -1,0 +1,35 @@
+body:has(#arrival) .way{visibility:hidden}
+#arrival{position:fixed;inset:0;z-index:4;background:var(--paper);color:#111;overflow:hidden;--x:5vw;--y:max(5svh,env(safe-area-inset-bottom));font-family:Inter,sans-serif}
+#arrival>*{position:absolute}
+.upper,.credit,.status{display:flex;justify-content:space-between;font:clamp(12px,1vw,18px) Mono,monospace}
+.upper{left:var(--x);right:var(--x);top:max(4svh,env(safe-area-inset-top));z-index:1}
+.type{left:var(--x);top:30%;z-index:1}
+#arrival h1{font:900 9vw/.82 Inter,Arial,sans-serif;letter-spacing:-.049em;margin:0 0 .34em}
+#arrival h1 svg{display:block;width:5em;height:auto}
+.signature{font-size:clamp(16px,1.75vw,44px);font-weight:650;letter-spacing:-.04em}
+#arrival figure{margin:0;left:74%;top:48%;height:min(83svh,65vw);aspect-ratio:3/4;transform:translate(-50%,-50%);mask-image:linear-gradient(90deg,transparent,#000 25% 75%,transparent),linear-gradient(transparent,#000 4% 94%,transparent);mask-composite:intersect}
+#arrival figure>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:brightness(var(--light));transition:opacity .14s}
+#arrival video{opacity:0}
+#arrival video.on{opacity:1}
+.control{left:var(--x);bottom:var(--y);width:34vw;z-index:1}
+.credit{bottom:calc(var(--y) + 1em);right:var(--x);gap:2vw}
+#arrival progress{appearance:none;display:block;width:100%;height:4px;border:0;background:#d1d0cb;margin:10px 0 12px;accent-color:var(--blue)}
+progress::-webkit-progress-bar{background:#d1d0cb}progress::-webkit-progress-value{background:var(--blue)}progress::-moz-progress-bar{background:var(--blue)}
+#enter{display:flex;width:100%;justify-content:space-between;align-items:center;font-weight:650;letter-spacing:-.045em;font-size:clamp(18px,1.8vw,36px)}
+#enter span{color:var(--blue);font-size:1.4em;line-height:1}
+#enter:disabled{visibility:hidden}
+#wipe{inset:0 -60%;background:var(--blue);transform:translateX(-110%) skewX(-30deg);z-index:3;pointer-events:none}
+@media(max-aspect-ratio:1/1){
+ #arrival{--x:6vw;--y:max(3svh,env(safe-area-inset-bottom))}
+ .upper{top:max(2.5svh,env(safe-area-inset-top))}
+ .type{top:8%;width:88%}
+ #arrival h1{font-size:min(17.4vw,8.5svh)}
+ .signature{font-size:clamp(13px,1.9svh,21px)}
+ #arrival figure{top:53%;left:50%;height:50svh}
+ .control{width:88%;bottom:calc(var(--y) + 3.3svh)}
+ .credit{left:var(--x);bottom:var(--y);font-size:clamp(10px,1.35svh,14px)}
+ #arrival progress{margin:5px 0;height:3px}
+}
+@media(min-aspect-ratio:2/1){.type{top:19%}#arrival h1{font-size:16svh}.control{width:41vw}.credit{font-size:11px}#arrival progress{margin:4px 0}}
+@media(max-height:660px) and (orientation:portrait){#arrival figure{height:43svh;top:50%}}
+@media(prefers-reduced-motion:reduce){#arrival *{transition:none!important}}

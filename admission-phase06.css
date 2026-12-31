@@ -1,0 +1,29 @@
+#admission{--blue:#a6221b;--tone:#a6221b;position:fixed;inset:0;z-index:80;background:#f4f3ef;color:#171918;overflow:auto;overscroll-behavior:contain}
+#admission .admit{min-height:100%;height:100dvh;width:100%;grid-template-columns:60% 40%;align-items:stretch}
+#admission aside.guidance{position:relative;left:auto;right:auto;top:auto;bottom:auto;transform:none;width:auto;max-width:none;height:auto;max-height:100%;flex-wrap:initial;gap:normal;box-shadow:none;border:0;background:var(--paper);color:#171918}
+#admission .guidance button{border:0;box-shadow:none;background:none;color:inherit}
+#admission .guidance .action{background:#a6221b;color:#fff}
+#admission .guidance .action:hover{background:#8d2016;color:#fff}
+#admission .guidance .omit,#admission .guidance .cancel{background:transparent;color:#4b4e48}
+#admission .stub{box-shadow:0 22px 48px -20px #111a,0 2px 6px #1113}
+#admission .omit{color:#3e403d}
+#admission .cancel{color:#555853}
+#admission .guidance{outline:none}
+body.admission-pending #hallView{visibility:hidden}
+@media(max-width:760px) and (orientation:portrait){#admission .admit{height:auto;min-height:100dvh}#admission .counter{min-height:54dvh}}
+@media (max-width: 760px) and (orientation: portrait) {
+ #admission .admit{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;height:auto;min-height:100dvh;position:relative}
+ #admission .counter{min-height:42dvh;padding:10px 0 4px;overflow:hidden}
+ #admission .stub{height:min(38dvh,104vw);width:auto;max-width:88vw}
+ #admission aside.guidance{display:block;max-height:none;overflow:visible;padding:10px 5vw calc(14px + env(safe-area-inset-bottom))}
+ #admission .guidance>small{font-size:12px}
+ #admission .guidance h1{font-size:9.2vw;line-height:.96;margin:6px 0 8px;letter-spacing:-.025em}
+ #admission .guidance h1 br{display:block}
+ #admission .guidance p{margin:4px 0;font-size:13px;line-height:1.5}
+ #admission .guidance .meter{margin:6px 0}
+ #admission .guidance .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+ #admission .guidance .row small{font-size:11px}
+ #admission .guidance .choices{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px}
+ #admission .guidance .choices button{min-height:42px;padding:0 12px;font-size:13px;margin:0}
+ #admission .guidance>.cancel{margin-top:6px;min-height:38px;padding:0;font-size:13px}
+}

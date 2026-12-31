@@ -1,0 +1,50 @@
+#admission{--tone:var(--blue)}
+.admit{width:100%;height:100%;display:grid;grid-template-columns:60% 40%;align-items:stretch;position:absolute;inset:0}
+.counter{display:grid;place-content:center;min-height:0;background:linear-gradient(100deg,#1c191523,transparent);container-type:size}
+.stub{position:relative;height:min(87cqh,115cqw);aspect-ratio:3/8;box-shadow:0 16px 25px -8px #16141152,0 1px 4px #16141133;transform:rotate(-3deg);animation:raise .52s cubic-bezier(.22,.68,.25,1)}
+.stub svg,.myvisit svg{width:100%;height:auto;display:block}
+#lift{position:absolute;inset:1.25% auto auto 3.3333%;width:93.3333%;height:36.25%;touch-action:none;user-select:none;cursor:grab;min-height:0;-webkit-tap-highlight-color:transparent}
+#lift:active{cursor:grabbing}
+#lift canvas{width:100%;height:100%;display:block}
+.guidance{background:var(--paper);padding:4vw 3.2vw;display:flex;flex-direction:column;justify-content:center;align-items:start;animation:slide .46s cubic-bezier(.22,.68,.25,1);overflow:auto}
+.guidance small{font-size:clamp(12px,1.1vw,18px)}
+.guidance h1{font-size:5.45vw;line-height:.94;letter-spacing:-.025em;font-weight:900;margin:.65em 0 .35em}
+.guidance .slash,.guidance .action,.meter i{background:var(--tone)}
+.guidance .action:hover{background:var(--ink)}
+.guidance .row,.meter,.choices{width:100%}
+.guidance .row{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.guidance .row small:last-child{text-align:right;color:#555750}
+.meter{margin:8px 0;background:#ccc;height:2px}
+.meter i{display:block;transform:scaleX(0);transform-origin:left;height:100%}
+.choices{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.omit,.cancel{font-size:14px}
+.confirmed #guide{color:var(--tone);font-weight:700}
+.confirmed #lift canvas{opacity:0;transition:opacity .42s .2s}
+.confirmed .stub{transform:rotate(0);transition:transform .46s}
+#passes{flex-wrap:wrap}
+.visit-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:5vw}
+.visit-grid h2{font-size:18px;margin:0 0 18px}
+#passes{display:flex;gap:4vw}
+#passes figure{margin:0;max-width:min(208px,40vw)}
+#passes svg{box-shadow:0 5px 14px #1112}
+#passes figcaption{margin-top:15px;font:14px/1.9 Mono}
+#passes a{display:inline-block;min-height:44px}
+@keyframes raise{from{opacity:0;transform:translateY(24%) rotate(-8deg)}}
+@keyframes slide{from{opacity:0;transform:translateX(12%)}}
+@media(max-width:760px) and (orientation:portrait){
+ .admit{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+ .counter{overflow:hidden}.stub{height:min(88cqh,190cqw)}
+ .guidance{padding:13px 5vw max(13px,env(safe-area-inset-bottom));display:grid;grid-template-columns:auto 1fr;gap:5px 10px;align-items:center}
+ .guidance>small,.guidance h1,.guidance p,.guidance .choices{grid-column:1/-1}
+ .guidance h1 br{display:none}.guidance h1{margin:3px 0;font-size:7.1vw}
+ .guidance p{margin:0;font-size:13px}
+ .guidance .meter{grid-column:1/-1;margin:4px 0}
+ .guidance .row{grid-column:1/-1}
+ .guidance .choices{margin:0;gap:14px}
+ .guidance .action{padding-inline:12px;margin:0}
+ .guidance .cancel{min-height:36px}
+ .visit-grid{display:block}.visit-grid h2{margin-top:30px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .guidance{padding:12px 3vw;justify-content:flex-start}.guidance h1{font-size:4vw;margin:8px 0}.guidance p,.choices{margin:4px 0}.choices{gap:2px}.choices button{font-size:13px}
+}

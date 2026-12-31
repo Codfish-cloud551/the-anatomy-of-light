@@ -1,0 +1,47 @@
+.map-shell{position:absolute;inset:0;overflow:auto;background:var(--paper);color:var(--ink);padding:14px 3vw 68px}
+.map-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-top:2px solid var(--ink);padding-top:10px;margin-bottom:10px}
+.map-head small{font:11px/1.4 Mono,"Microsoft YaHei",sans-serif;color:#646664}
+.map-title{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.2;margin-top:3px}
+.map-title small{font:12px "Microsoft YaHei",sans-serif;font-weight:400;letter-spacing:0;margin-left:12px;color:#5d5f5b}
+.map-legend{display:flex;gap:16px;align-items:center;font:12px Inter,"Microsoft YaHei",sans-serif;flex-wrap:wrap;justify-content:flex-end;color:#333}
+.map-legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.sw{display:inline-block;width:16px;height:4px}
+.sw-al{background:#a6221b}.sw-ga{background:#1746ff}
+.sw-here{width:9px;height:9px;border-radius:50%;background:#a6221b;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(166,34,27,.4)}
+.map-jumps{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.map-jump{min-height:36px;padding:0 14px;border:1px solid #c6c8c5;background:transparent;font-size:12.5px;font-weight:600;color:#20211e;text-align:left}
+.map-jump:hover{background:#eceae4;color:#111}
+.jump-se{border-color:rgba(166,34,27,.45);color:#a6221b}
+.jump-c{border-color:rgba(23,70,255,.35);color:#1746ff}
+.map-jump-note{font:12px "Microsoft YaHei",sans-serif;color:#6a6c67;margin-left:8px}
+.map-viewport{max-width:100%;overflow-x:auto;border-top:1px solid #d4d2cb;border-bottom:1px solid #d4d2cb;scrollbar-width:thin;scrollbar-color:#8a8d89 var(--paper)}
+#museum-map{display:block;width:100%;min-width:1000px;height:calc(100dvh - 248px);min-height:480px;max-height:820px}
+.map-destination{cursor:pointer;outline:none}
+.map-destination .hit{fill:transparent;stroke:transparent;stroke-width:2}
+.map-destination.special:hover .hit,.map-destination.special:focus-visible .hit{stroke:#a6221b;stroke-width:2.5}
+.map-destination.collection:hover .hit,.map-destination.collection:focus-visible .hit{stroke:#1746ff;stroke-width:2.5}
+.map-destination.hall-d:hover .hit,.map-destination.hall-d:focus-visible .hit{stroke:#151515;stroke-width:2}
+.map-destination text{font-family:Inter,"Microsoft YaHei",sans-serif}
+.you-here .here-label{font-family:Inter,"Microsoft YaHei",sans-serif}
+.map-pan{display:none;margin:8px 0;font-size:11px;color:#646664}
+.map-hr-note{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:18px 0 8px;border-top:2px solid var(--ink);margin-top:16px}
+.map-hr-note b{font-size:13px;display:block;padding-bottom:8px;border-bottom:1px solid #c6c8c5}
+.map-hr-note p{margin:10px 0 0;font-size:13px;line-height:1.75;color:#3a3b38;max-width:none}
+@media(max-width:900px){
+ .map-shell{padding:12px 14px 76px}
+ .map-head{display:block;padding-top:8px}
+ .map-title{font-size:20px}
+ .map-title small{display:block;margin:4px 0 0;font-size:11px}
+ .map-legend{justify-content:flex-start;margin-top:8px;gap:12px;font-size:11px}
+ .map-jumps{gap:6px}
+ .map-jump{min-height:38px;padding:0 10px;font-size:12px}
+ .map-jump-note{display:none}
+ #museum-map{height:auto;min-height:0;min-width:980px}
+ .map-pan{display:block}
+ .map-hr-note{grid-template-columns:1fr;gap:14px}
+}
+@media(prefers-reduced-motion:reduce){.map-destination .hit{transition:none}}
+.map-shell{padding-bottom:96px}
+.map-hr-note{margin-bottom:20px}
+.map-shell:has(.map-hr-note) #museum-map{height:calc(100dvh - 360px);min-height:400px}
+@media(max-width:900px){.map-shell:has(.map-hr-note) #museum-map{height:auto;min-height:0}.map-shell{padding-bottom:96px}}

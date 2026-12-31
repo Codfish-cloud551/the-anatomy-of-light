@@ -1,0 +1,35 @@
+#page .alGuide,#page .alTicket{color:#20211e;background:#f7f6f2;display:grid;align-items:center;min-height:100%;padding:24px 4%;gap:4%}
+#page .alGuide{grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr)}
+.agFigure{text-align:center}
+#routeMap{display:block;width:100%;height:min(60dvh,610px);margin:0 auto}
+#routeMap [data-room]{cursor:pointer}
+#routeMap [data-room]:hover{fill:#f3dfd9;stroke:#ab3122}
+.agLegend{display:flex;align-items:center;justify-content:center;gap:22px;color:#484944;margin:13px auto 0;font-size:13px}
+.agLegend span{display:flex;align-items:center;gap:7px}
+.agLegend span:before{content:"";background:#ab3122;height:10px;width:10px;border-radius:50%}
+.agLegend span:nth-child(2):before{background:#d8d9d3;border:1px solid #63635f;border-radius:0}
+.agLegend span:last-child:before{border-radius:0;width:22px;height:2px}
+.agSide{font-size:15px}
+.agSide>div{padding-bottom:16px;border-bottom:2px solid #20211e;font-weight:bold}
+.agSide small{font:11px Arial,sans-serif;margin-left:8px;color:#61625b}
+#page .agSide button[data-go]{color:inherit;background:transparent;width:100%;border:0;border-bottom:1px solid #cdcdc7;display:flex;justify-content:start;align-items:center;text-align:left;min-height:56px;height:min(8.1dvh,80px);padding:0 5px;gap:15px}
+#page .agSide button:is([aria-current=location],[data-go]:hover){color:#ab3122;background:#efece5}
+.agSide [data-go] b{font:600 24px Arial,sans-serif}
+.agSide [data-go] span{font-weight:bold;font-size:16px;line-height:1.25}
+.agSide [data-go] small{display:block;margin:3px 0 0}
+.agSide [data-go] em{font:12px Arial,'Microsoft YaHei',sans-serif;margin-left:auto}
+.agSide svg,.alTicket svg{height:17px;width:17px}
+#startRoute,#saveTicket{background:#20211e;color:white;display:flex;padding:0 22px;gap:10px;align-items:center;justify-content:center;font-size:14px;min-height:46px;border:0}
+#startRoute{width:100%;margin-top:20px}
+#startRoute:hover,#saveTicket:hover{background:#ab3122;color:white}
+#page .alTicket{background:#e4e3de;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:center;gap:24px}
+#visitTicket{position:static;transform:none;width:min(100%,103dvh);height:auto;max-height:none;touch-action:auto}
+@media(max-width:760px){
+ #page .alGuide{grid-template-columns:minmax(0,1fr);padding:15px;gap:23px}
+ #routeMap{height:min(46dvh,90vw);min-height:260px}
+ .agLegend{font-size:12px;gap:14px}
+ .agLegend span{gap:5px}
+ .agSide>div{padding-bottom:10px}
+ #page .agSide button[data-go]{height:56px;gap:10px}
+ .agSide [data-go] b{font-size:20px}
+}

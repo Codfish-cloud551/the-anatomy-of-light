@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光的骨骼 · THE ANATOMY OF LIGHT</title><link rel="icon" href="data:,"><meta name="al-build" content="/*buildId*/">
+<style>/*styles*/</style>
+<canvas id="hallView" aria-label="光的骨骼 · 实时展厅"></canvas>
+<section id="admission" role="dialog" aria-modal="true" aria-label="光的骨骼专属门票"></section>
+<div id="ui" inert>
+<header>
+ <strong>光的骨骼<small>THE ANATOMY OF LIGHT</small></strong>
+ <span id="current" aria-live="polite"></span>
+ <div class="top"><button id="home" title="返回展览入口"></button><button id="help" title="参观帮助"></button><button id="axon" title="全馆导览"><span>地图</span></button></div>
+</header>
+<div id="pins"></div><aside></aside><div id="loading">光的骨骼　 /　未亮</div>
+<section id="end" hidden><span></span><div><button id="ticket">纪念票</button><button id="repeat">熄灭</button><button id="continue">继续参观</button><button id="hall">返回个人博物馆</button><button id="leave">离场</button></div></section>
+<footer>
+ <nav><button id="play" title="推荐路线"><span>推荐路线</span></button><div id="chapter"></div><a id="read" href="Reading.html" target="_blank" rel="noopener" title="图文读本与来源声明"></a></nav>
+ <input id="scrub" type="range" min="0" max="10000" value="0" aria-label="参观进度">
+</footer></div>
+<dialog aria-labelledby="caption"><div class="bar"><button id="back" title="返回上页" hidden></button><h1 id="caption"></h1><button id="dismiss" title="关闭"></button></div><div id="page"></div></dialog>
+<script>window.AL_BUILD='/*buildId*/';window.catalog=/*catalog*/;document.body.classList.add('admission-pending');if(!document.querySelector('canvas').getContext('webgl2',{antialias:true})){location.replace('Reading.html')}else{/*bundle*/}</script></html>

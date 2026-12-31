@@ -1,0 +1,32 @@
+{
+  "vermilion": {
+    "enabled": true,
+    "source": "frame",
+    "replacement": "vermilion.glb",
+    "status": "待替换 · 深朱红椭圆灯笼，V2Fun 竹骨实例与透光内衬",
+    "anchor": [-5.19, 10.0, 8.09],
+    "scale": [0.314, 0.236],
+    "yaw": -17,
+    "ceiling": 10.35
+  },
+  "ivory": {
+    "enabled": true,
+    "source": "frame",
+    "replacement": "ivory.glb",
+    "status": "米白纸灯 · V2Fun 竹骨实例与透光内衬",
+    "anchor": [5.50, 8.0, 3.42],
+    "scale": [0.181, 0.211],
+    "yaw": -29,
+    "ceiling": 10.35
+  },
+  "cane": {
+    "enabled": true,
+    "source": "frame",
+    "replacement": "cane.glb",
+    "status": "裸竹骨 · V2Fun 灯彩骨架实例",
+    "anchor": [11.19, 2.94, 4.85],
+    "scale": [0.237, 0.237],
+    "yaw": 42,
+    "ceiling": 10.00
+  }
+}

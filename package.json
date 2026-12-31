@@ -1,0 +1,18 @@
+{
+  "name": "anatomy-of-light-phase07",
+  "version": "7.0.0",
+  "private": true,
+  "description": "THE ANATOMY OF LIGHT — Phase 07 museography pro source, museum shell and public build",
+  "scripts": {
+    "build": "node build.cjs",
+    "test:p0": "node tools/p0-integration.cjs",
+    "test": "node tools/qa-all.cjs",
+    "test:member-share": "node tools/verify-member-share-phase07.cjs",
+    "serve": "python -B tools/serve.py"
+  },
+  "devDependencies": {
+    "three": "0.183.2",
+    "esbuild": "0.27.7",
+    "lucide": "0.468.0"
+  }
+}
